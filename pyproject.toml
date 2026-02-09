@@ -1,0 +1,14 @@
+[project]
+name = "conf-10-02-26"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiogram>=3.24.0",
+    "langchain>=0.3.27",
+    "langchain-gigachat>=0.3.12",
+    "langgraph>=1.0.1",
+    "loguru>=0.7.3",
+    "pydantic-settings>=2.12.0",
+]
